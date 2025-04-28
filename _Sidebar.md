@@ -12,5 +12,5 @@
 - 🧪 **[Testing](testing)**
 - 🔍 **[Code Review Process](code-review-process)**
 - 🪈 **[CI/CD Pipeline](release-and-deployment-pipeline)**
-- 📅 **[Project Management](project-management)**
+- 📅 **[Project Management](https://github.com/orgs/Learnathon-By-Geeky-Solutions/projects/5)**
 - 👥 **[Our Team](team)**
