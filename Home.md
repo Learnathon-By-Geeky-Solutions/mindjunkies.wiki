@@ -11,15 +11,7 @@ Start exploring and let's redefine learning together!
 
 ## Biddyapeeth
 
+
 BiddyaPeeth is a comprehensive Learning Management System (LMS) designed to facilitate online learning and course management. The platform allows teachers to create, manage, and publish courses while enabling students to enroll, learn, and track their progress. With features like live video conferencing and role-based dashboards, BiddyaPeeth aims to provide a seamless and engaging learning experience.
-
-
-
-# 🚀 How Mindjunkies Works
-
-1️⃣ Students enroll in live courses or discussion-based programs tailored to their interests.  
-2️⃣ Mindjunkies connects them with expert instructors and an active learning community.  
-3️⃣ Classes are conducted live, with real-time interaction, Q&A sessions, and collaborative activities.  
-4️⃣ Students grow their skills, earn certifications, and become part of a thriving educational network. 
 ---
 
