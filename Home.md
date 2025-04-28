@@ -7,7 +7,28 @@ Biddyapeeth is built on the belief that education should be vibrant, inclusive, 
 
 Start exploring and let's redefine learning together!
 
+------------------------------------------------------------------------
 
+# Table of content
+
+| **Section**        | **Link**                                                                                     |
+|--------------------|----------------------------------------------------------------------------------------------|
+| 🌐 **Home**        | [home](home)                                                                                 |
+| 📊 **Project Overview** | [Project Overview](Project-overview)                                                      |
+| ⚙️ **Features**    | [features](features)                                                                          |
+| 🎨 **Design Documentation** | [design-documentation](design-documentation)                                             |
+| 📝 **Software Requirements Specification (SRS)** | [software-requirement-specification](software-requirement-specification)            |
+| 🏗️ **Software Architecture** | [software-architecture](software-architecture)                                         |
+| 💻 **Technology Stack** | [technology-stack](technology-stack)                                                      |
+| 🗄️ **Database Design** | [database-design](database-design)                                                         |
+| 🔄 **Development Process** | [development-process](development-process)                                               |
+| 🧪 **Testing**     | [testing](testing)                                                                            |
+| 🔍 **Code Review Process** | [code-review-process](code-review-process)                                              |
+| 🪈 **CI/CD Pipeline** | [release-and-deployment-pipeline](release-and-deployment-pipeline)                          |
+| 📅 **Project Management** | [Project Management](https://github.com/orgs/Learnathon-By-Geeky-Solutions/projects/5)   |
+| 👥 **Our Team**    | [team](team)                                                                                 |
+
+----------------------------------------------------------------
 
 # Biddyapeeth
 
@@ -61,3 +82,23 @@ Biddyapeeth brings structured, interactive learning — all in one powerful plat
 
 Let's explore our [project overview]() section.
 
+Here is the table format for the **Table of Contents**:
+
+| **Section**        | **Link**                                                                                     |
+|--------------------|----------------------------------------------------------------------------------------------|
+| 🌐 **Home**        | [[home](https://chatgpt.com/c/home)](home)                                                                                 |
+| 📊 **[Project Overview](https://chatgpt.com/c/Project-overview)** | [Project Overview](Project-overview)                                                      |
+| ⚙️ **Features**    | [[features](https://chatgpt.com/c/features)](features)                                                                          |
+| 🎨 **Design Documentation** | [[design-documentation](https://chatgpt.com/c/design-documentation)](design-documentation)                                             |
+| 📝 **Software Requirements Specification (SRS)** | [[software-requirement-specification](https://chatgpt.com/c/software-requirement-specification)](software-requirement-specification)            |
+| 🏗️ **Software Architecture** | [[software-architecture](https://chatgpt.com/c/software-architecture)](software-architecture)                                         |
+| 💻 **Technology Stack** | [[technology-stack](https://chatgpt.com/c/technology-stack)](technology-stack)                                                      |
+| 🗄️ **Database Design** | [[database-design](https://chatgpt.com/c/database-design)](database-design)                                                         |
+| 🔄 **Development Process** | [[development-process](https://chatgpt.com/c/development-process)](development-process)                                               |
+| 🧪 **Testing**     | [[testing](https://chatgpt.com/c/testing)](testing)                                                                            |
+| 🔍 **Code Review Process** | [[code-review-process](https://chatgpt.com/c/code-review-process)](code-review-process)                                              |
+| 🪈 **CI/CD Pipeline** | [[release-and-deployment-pipeline](https://chatgpt.com/c/release-and-deployment-pipeline)](release-and-deployment-pipeline)                          |
+| 📅 **[Project Management](https://github.com/orgs/Learnathon-By-Geeky-Solutions/projects/5)** | [Project Management](https://github.com/orgs/Learnathon-By-Geeky-Solutions/projects/5)   |
+| 👥 **Our Team**    | [[team](https://chatgpt.com/c/team)](team)                                                                                 |
+
+You can use this table in your documentation for easy navigation! Let me know if you'd like any other adjustments.
