@@ -1,9 +1,10 @@
 # 📚 Table of Contents
 
 - 🌐 **[Home](home)**
-- 📊 **[Project Overview](Project-overview)**
+- 📊 **[Project Overview](project-overview)**
 - ⚙️ **[Features](features)**
 - 🎨 **[Design Documentation](design-documentation)**
+- 🎨 **[UI/UX Design](ui-ux-design)**  <!-- ✅ Added UI/UX Design here -->
 - 📝 **[Software Requirements Specification (SRS)](software-requirement-specification)**
 - 🏗️ **[Software Architecture](software-architecture)**
 - 💻 **[Technology Stack](technology-stack)**
