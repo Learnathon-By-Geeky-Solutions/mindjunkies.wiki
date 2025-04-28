@@ -1,7 +1,7 @@
 # 📚 Table of Contents
 
 - 🌐 **[Home](home)**
-- 📊 **[Project Overview](Project overview)**
+- 📊 **[Project Overview](Project-overview)**
 - ⚙️ **[Features](features)**
 - 🎨 **[Design Documentation](design-documentation)**
 - 📝 **[Software Requirements Specification (SRS)](software-requirement-specification)**
