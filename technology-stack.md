@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Got it!<br>
+<!--StartFragment--><html><head></head><body><br>
 <h1>🛠 Technology Stack</h1>
 <h2>🚀 Core Framework &amp; Backend</h2>
 <p><a href="https://www.djangoproject.com/"><img src="https://img.shields.io/badge/Django-Framework-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django"></a><br>
