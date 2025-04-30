@@ -4,6 +4,12 @@
 <h1>🚀 Development Process</h1>
 <p>Our development workflow is divided into four categories: <strong>Feature</strong>, <strong>Refactor</strong>, <strong>Fix</strong>, and <strong>Migrations</strong>.</p>
 <hr>
+
+<img src="https://github.com/user-attachments/assets/db44dc6f-bcbd-433e-8b94-c09b7fe515bc" alt="git-workflow" width="600"/>
+
+
+<hr>
+
 <h2>📦 Branch Naming Convention</h2>
 
 Type | Branch Prefix Example
