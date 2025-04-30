@@ -5,24 +5,39 @@
 
 ## 🚀 Team Leader
 
-### [[Shafayet Sadi](https://github.com/Shafayetsadi)](https://github.com/Shafayetsadi)  
+### [Shafayetul Huda Sadi](https://github.com/Shafayetsadi)
 *Team Leader*  
+
+Department of Electrical & Computer Engineering
+
+Rajshahi University of Engineering & Technology, Rajshahi
 
 ---
 
 ## 🌟 Team Members
 
-### [[Md. Tonmoy](https://github.com/md-tonmoy007)](https://github.com/md-tonmoy007)  
+### [Md. Tonmoy Hossain Jifat](https://github.com/md-tonmoy007)
 *Team Member*  
 
-### [[Saima Learnathon](https://github.com/SaimaLearnathon)](https://github.com/SaimaLearnathon)  
+Department of Electrical & Computer Engineering
+
+Rajshahi University of Engineering & Technology, Rajshahi
+
+
+### [Farhana Islam Saima](https://github.com/SaimaLearnathon)
 *Team Member*  
+
+
+Department of Electrical & Computer Engineering
+
+Rajshahi University of Engineering & Technology, Rajshahi
+
 
 ---
 
 ## 🎓 Mentor
 
-### [[Md. Redwanuzzaman](https://github.com/redwanuzzaman)](https://github.com/redwanuzzaman)  
+### [Md. Redwanuzzaman](https://github.com/redwanuzzaman)
 *Mentor*  
 
 ---
